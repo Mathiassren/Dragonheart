@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 10 4% 4%; /* #0A0A0B */
+    --foreground: 240 10% 93%; /* #ECEAF6 */
+    --card: 240 6% 7%; /* #111118 */
+    --card-foreground: 240 10% 93%; /* #ECEAF6 */
+    --popover: 240 6% 7%; /* #111118 */
+    --popover-foreground: 240 10% 93%; /* #ECEAF6 */
+    --primary: 327 100% 62%; /* #FF3FA4 */
+    --primary-foreground: 240 10% 93%; /* #ECEAF6 */
+    --secondary: 252 100% 67%; /* #7A5CFF */
+    --secondary-foreground: 240 10% 93%; /* #ECEAF6 */
+    --muted: 240 4% 13%; /* #222230 */
+    --muted-foreground: 240 10% 60%;
+    --accent: 180 100% 50%; /* #0FF0FC */
+    --accent-foreground: 10 4% 4%; /* #0A0A0B */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 240 10% 93%;
+    --border: 240 4% 13%; /* #222230 */
+    --input: 240 4% 13%; /* #222230 */
+    --ring: 327 100% 62%; /* #FF3FA4 */
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 10 4% 4%; /* #0A0A0B */
+    --foreground: 240 10% 93%; /* #ECEAF6 */
+    --card: 240 6% 7%; /* #111118 */
+    --card-foreground: 240 10% 93%; /* #ECEAF6 */
+    --popover: 240 6% 7%; /* #111118 */
+    --popover-foreground: 240 10% 93%; /* #ECEAF6 */
+    --primary: 327 100% 62%; /* #FF3FA4 */
+    --primary-foreground: 240 10% 93%; /* #ECEAF6 */
+    --secondary: 252 100% 67%; /* #7A5CFF */
+    --secondary-foreground: 240 10% 93%; /* #ECEAF6 */
+    --muted: 240 4% 13%; /* #222230 */
+    --muted-foreground: 240 10% 60%;
+    --accent: 180 100% 50%; /* #0FF0FC */
+    --accent-foreground: 10 4% 4%; /* #0A0A0B */
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 240 10% 93%;
+    --border: 240 4% 13%; /* #222230 */
+    --input: 240 4% 13%; /* #222230 */
+    --ring: 327 100% 62%; /* #FF3FA4 */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+  }
+  html {
+    @apply dark;
+  }
+}
+
+@layer components {
+  .dungeon-gradient {
+    background: linear-gradient(135deg, #ff3fa4 0%, #7a5cff 50%, #0ff0fc 100%);
+  }
+
+  .neon-glow {
+    box-shadow: 0 0 20px rgba(255, 63, 164, 0.3);
+  }
+
+  .cyber-border {
+    border: 1px solid;
+    border-image: linear-gradient(45deg, #ff3fa4, #7a5cff, #0ff0fc) 1;
+  }
+}
